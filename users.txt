@@ -1,0 +1,6 @@
+dcd@uliege.be password
+vj@uliege.be password
+dcd@info.uliege.be password
+vj@info.uliege.be password
+dcd@gembloux.uliege.be password
+vj@gembloux.uliege.be password
